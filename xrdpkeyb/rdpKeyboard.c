@@ -502,7 +502,9 @@ rdpkeybPlug(pointer module, pointer options, int *errmaj, int *errmin)
 {
     LOG(LOG_LEVEL_TRACE, "rdpkeybPlug:");
     xf86AddInputDriver(&rdpkeyb, module, 0);
+#if 0
     xorgxrdpCheckWrap();
+#endif
     return module;
 }
 
